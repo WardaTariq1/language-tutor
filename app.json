@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Lingua Loop",
+    "slug": "language-tutor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.portfolio.languagetutor",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Record a clip for voluntary transcription.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.portfolio.languagetutor",
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow recording for transcription."
+        }
+      ]
+    ]
+  }
+}
